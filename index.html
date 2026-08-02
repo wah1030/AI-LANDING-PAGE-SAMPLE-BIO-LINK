@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Chun Wah Gan - 全民AI导师</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;600;700&amp;family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface": "#0c1324",
+                        "primary-fixed": "#a2eeff",
+                        "inverse-on-surface": "#2a3043",
+                        "on-primary-container": "#005763",
+                        "tertiary-fixed": "#d8e3fb",
+                        "secondary-container": "#6f00be",
+                        "surface-bright": "#33394c",
+                        "outline-variant": "#3c494c",
+                        "on-primary-fixed": "#001f25",
+                        "tertiary-fixed-dim": "#bcc7de",
+                        "on-surface": "#dce1fb",
+                        "on-tertiary": "#263143",
+                        "surface-container": "#191f31",
+                        "surface-container-lowest": "#070d1f",
+                        "surface-container-low": "#151b2d",
+                        "on-primary": "#00363e",
+                        "on-tertiary-fixed-variant": "#3c475a",
+                        "error": "#ffb4ab",
+                        "on-error": "#690005",
+                        "tertiary": "#d2ddf5",
+                        "primary": "#8aebff",
+                        "on-secondary": "#490080",
+                        "on-primary-fixed-variant": "#004e5a",
+                        "surface-container-high": "#23293c",
+                        "secondary": "#ddb7ff",
+                        "inverse-surface": "#dce1fb",
+                        "secondary-fixed": "#f0dbff",
+                        "surface-variant": "#2e3447",
+                        "on-secondary-fixed-variant": "#6900b3",
+                        "primary-container": "#22d3ee",
+                        "surface-tint": "#2fd9f4",
+                        "on-tertiary-fixed": "#111c2d",
+                        "secondary-fixed-dim": "#ddb7ff",
+                        "on-tertiary-container": "#444f63",
+                        "inverse-primary": "#006877",
+                        "background": "#0c1324",
+                        "error-container": "#93000a",
+                        "on-surface-variant": "#bbc9cd",
+                        "on-secondary-fixed": "#2c0051",
+                        "surface-dim": "#0c1324",
+                        "primary-fixed-dim": "#2fd9f4",
+                        "on-secondary-container": "#d6a9ff",
+                        "surface-container-highest": "#2e3447",
+                        "on-background": "#dce1fb",
+                        "tertiary-container": "#b6c1d9",
+                        "outline": "#859397",
+                        "on-error-container": "#ffdad6"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "stack-gap": "1rem",
+                        "element-padding-y": "1rem",
+                        "element-padding-x": "1.25rem",
+                        "section-padding": "2.5rem",
+                        "container-max": "640px"
+                    },
+                    "fontFamily": {
+                        "code-sm": ["JetBrains Mono"],
+                        "body-lg": ["Inter"],
+                        "label-caps": ["JetBrains Mono"],
+                        "display-lg-mobile": ["Geist"],
+                        "headline-md": ["Geist"],
+                        "display-lg": ["Geist"],
+                        "body-md": ["Inter"]
+                    },
+                    "fontSize": {
+                        "code-sm": ["14px", { "lineHeight": "1.4", "fontWeight": "400" }],
+                        "body-lg": ["18px", { "lineHeight": "1.6", "letterSpacing": "0", "fontWeight": "400" }],
+                        "label-caps": ["12px", { "lineHeight": "1.0", "letterSpacing": "0.1em", "fontWeight": "500" }],
+                        "display-lg-mobile": ["32px", { "lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "headline-md": ["24px", { "lineHeight": "1.3", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+                        "display-lg": ["48px", { "lineHeight": "1.1", "letterSpacing": "-0.04em", "fontWeight": "700" }],
+                        "body-md": ["16px", { "lineHeight": "1.6", "letterSpacing": "0", "fontWeight": "400" }]
+                    }
+                },
+            }
+        }
+    </script>
+<style>
+        .glass-panel {
+            background-color: rgba(15, 23, 42, 0.4);
+            backdrop-filter: blur(12px) saturate(180%);
+            -webkit-backdrop-filter: blur(12px) saturate(180%);
+            border: 1px solid rgba(30, 41, 59, 1);
+        }
+        .glass-panel:hover {
+            background-color: rgba(15, 23, 42, 0.6);
+            box-shadow: 0 0 15px rgba(34, 211, 238, 0.2);
+        }
+        .premium-btn {
+            background: rgba(15, 23, 42, 0.6);
+            border: 1px solid rgba(138, 235, 255, 0.2);
+            transition: all 0.3s ease;
+        }
+        .premium-btn:hover {
+            background: linear-gradient(90deg, rgba(34, 211, 238, 0.1), rgba(168, 85, 247, 0.1));
+            border-color: rgba(138, 235, 255, 0.8);
+            box-shadow: 0 0 15px rgba(34, 211, 238, 0.5);
+            transform: translateY(-2px);
+        }
+        .input-underline {
+            background: transparent;
+            border: none;
+            border-bottom: 2px solid rgba(51, 65, 85, 1);
+            border-radius: 0;
+            padding-left: 0;
+            padding-right: 0;
+            transition: border-color 0.3s ease;
+        }
+        .input-underline:focus {
+            box-shadow: none;
+            border-bottom-color: #8aebff;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background antialiased min-h-screen font-body-md overflow-x-hidden">
+<!-- Top Nav -->
+<nav class="bg-transparent docked full-width top-0 flex justify-between items-center w-full px-element-padding-x py-element-padding-y max-w-container-max mx-auto z-50">
+<div class="font-headline-md text-headline-md font-bold text-primary" data-lang-key="title">全民AI导师</div>
+<div class="flex gap-4 items-center">
+<select class="bg-surface-variant text-on-surface text-sm rounded-md border border-outline-variant px-2 py-1 focus:ring-primary focus:border-primary" id="lang-switcher">
+<option selected="" value="CN">中文</option>
+<option value="MY">BM</option>
+<option value="EN">EN</option>
+</select>
+<button class="text-primary hover:text-primary-fixed transition-colors scale-95 active:scale-90 transition-transform">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">share</span>
+</button>
+</div>
+</nav>
+<!-- Main Container -->
+<main class="w-full max-w-container-max mx-auto px-element-padding-x pb-section-padding pt-8 flex flex-col gap-section-padding">
+<!-- Profile Header -->
+<header class="flex flex-col items-center text-center gap-stack-gap">
+<div class="relative w-32 h-32 md:w-40 md:h-40 rounded-full p-[2px] bg-gradient-to-br from-primary to-secondary">
+<img alt="Profile Avatar" class="w-full h-full rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAuOFoFZihd-gfLZt-ND_JqL4Lo3KoXlLMcnVBMVuyOXlvQbO7ghjSOOT3d40eBWOmIevsntGmCRW8qyAP4FNncIK3HuKKelRQjF1hwVRh-vwsQHVEZxEP9HY5J1lJOr7uv_hHgw6RZcs1x6gjLSc7Ujl9_Ir5eAA2SC6RTesaJ7JML3d3yP5XVO2RLgbrRwgo92bjQeTqqby7vnjwnqf1IRIs6w2ao7aUKK-UvyvsxH-Bmn6UHdAmmj68a5yNP9Y4zFw"/>
+<div class="absolute bottom-0 right-2 w-4 h-4 rounded-full bg-primary-container border-2 border-background shadow-[0_0_8px_rgba(34,211,238,0.8)] animate-pulse"></div>
+</div>
+<div class="flex flex-col items-center">
+<h1 class="font-display-lg-mobile md:font-display-lg text-display-lg-mobile md:text-display-lg text-white mb-2">Chun Wah Gan</h1>
+<div class="flex items-center gap-2 mb-4">
+<span class="px-3 py-1 bg-secondary rounded-full font-label-caps text-label-caps text-on-secondary" data-lang-key="badge_title">全民AI导师</span>
+<span class="px-3 py-1 bg-surface-variant border border-outline-variant rounded-full font-label-caps text-label-caps text-on-surface flex items-center gap-1">
+<span class="w-2 h-2 rounded-full bg-primary-container animate-pulse"></span> ONLINE
+                    </span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-md mx-auto" data-lang-key="bio">
+                    帮助您掌握 AI 技术，提高工作效率并优化业务运营。让我们一起构建智慧未来！
+                </p>
+</div>
+</header>
+<!-- Links Section -->
+<section class="flex flex-col gap-stack-gap w-full">
+<a class="premium-btn w-full rounded-xl p-element-padding-y px-element-padding-x flex items-center gap-4 relative overflow-hidden group" href="https://tiktok.com" rel="noopener noreferrer" target="_blank">
+<div class="w-12 h-12 rounded-lg bg-black flex items-center justify-center border border-primary text-white text-xl">
+<i class="fa-brands fa-tiktok"></i>
+</div>
+<div class="flex-1 text-left">
+<h3 class="font-headline-md text-[18px] md:text-headline-md text-white group-hover:text-primary transition-colors" data-lang-key="link_tiktok_title">TikTok - 全民AI导师</h3>
+<p class="font-body-md text-sm text-on-surface-variant" data-lang-key="link_tiktok_desc">观看轻松的AI教程和科技提示</p>
+</div>
+<span class="material-symbols-outlined text-primary opacity-0 group-hover:opacity-100 transition-opacity transform translate-x-[-10px] group-hover:translate-x-0">arrow_forward</span>
+</a>
+<a class="premium-btn w-full rounded-xl p-element-padding-y px-element-padding-x flex items-center gap-4 relative overflow-hidden group" href="https://instagram.com" rel="noopener noreferrer" target="_blank">
+<div class="w-12 h-12 rounded-lg bg-gradient-to-tr from-purple-600 to-pink-500 flex items-center justify-center text-white text-xl">
+<i class="fa-brands fa-instagram"></i>
+</div>
+<div class="flex-1 text-left">
+<h3 class="font-headline-md text-[18px] md:text-headline-md text-white group-hover:text-primary transition-colors">Instagram - @gan1001</h3>
+<p class="font-body-md text-sm text-on-surface-variant" data-lang-key="link_ig_desc">生活方式，每日分享和幕后花絮</p>
+</div>
+<span class="material-symbols-outlined text-primary opacity-0 group-hover:opacity-100 transition-opacity transform translate-x-[-10px] group-hover:translate-x-0">arrow_forward</span>
+</a>
+<a class="premium-btn w-full rounded-xl p-element-padding-y px-element-padding-x flex items-center gap-4 relative overflow-hidden group" href="https://facebook.com" rel="noopener noreferrer" target="_blank">
+<div class="w-12 h-12 rounded-lg bg-blue-600 flex items-center justify-center text-white text-xl">
+<i class="fa-brands fa-facebook-f"></i>
+</div>
+<div class="flex-1 text-left">
+<h3 class="font-headline-md text-[18px] md:text-headline-md text-white group-hover:text-primary transition-colors" data-lang-key="link_fb_title">Facebook 主页</h3>
+<p class="font-body-md text-sm text-on-surface-variant" data-lang-key="link_fb_desc">关注社区更新和AI讨论</p>
+</div>
+<span class="material-symbols-outlined text-primary opacity-0 group-hover:opacity-100 transition-opacity transform translate-x-[-10px] group-hover:translate-x-0">arrow_forward</span>
+</a>
+<a class="premium-btn w-full rounded-xl p-element-padding-y px-element-padding-x flex items-center gap-4 relative overflow-hidden group" href="https://wa.me/60166200728?text=Hello%20Chun%20Wah%20Gan,%20saya%20berminat%20dengan%20slot%20latihan%20AI%20anda." rel="noopener noreferrer" target="_blank">
+<div class="w-12 h-12 rounded-lg bg-[#25D366] flex items-center justify-center text-white text-xl">
+<i class="fa-brands fa-whatsapp"></i>
+</div>
+<div class="flex-1 text-left">
+<h3 class="font-headline-md text-[18px] md:text-headline-md text-white group-hover:text-primary transition-colors" data-lang-key="link_wa_title">通过 WhatsApp 联系我</h3>
+<p class="font-body-md text-sm text-on-surface-variant" data-lang-key="link_wa_desc">企业会议，个人辅导或商业合作</p>
+</div>
+<span class="material-symbols-outlined text-primary opacity-0 group-hover:opacity-100 transition-opacity transform translate-x-[-10px] group-hover:translate-x-0">arrow_forward</span>
+</a>
+<a class="premium-btn w-full rounded-xl p-element-padding-y px-element-padding-x flex items-center gap-4 relative overflow-hidden group" href="mailto:wah1030@gmail.com">
+<div class="w-12 h-12 rounded-lg bg-gradient-to-br from-emerald-500 to-teal-600 flex items-center justify-center text-white text-xl">
+<i class="fa-solid fa-envelope"></i>
+</div>
+<div class="flex-1 text-left">
+<h3 class="font-headline-md text-[18px] md:text-headline-md text-white group-hover:text-primary transition-colors" data-lang-key="link_email_title">通过电子邮件联系我</h3>
+<p class="font-body-md text-sm text-on-surface-variant" data-lang-key="link_email_desc">企业会议，个人辅导或商业合作</p>
+</div>
+<span class="material-symbols-outlined text-primary opacity-0 group-hover:opacity-100 transition-opacity transform translate-x-[-10px] group-hover:translate-x-0">arrow_forward</span>
+</a>
+</section>
+<!-- Contact Form (Glassmorphism Card) -->
+<section class="w-full">
+<div class="glass-panel rounded-xl p-element-padding-x py-section-padding relative overflow-hidden">
+<!-- Highlight effect -->
+<div class="absolute top-0 left-0 w-full h-px bg-gradient-to-r from-transparent via-white/20 to-transparent"></div>
+<div class="absolute top-0 left-0 w-32 h-32 bg-white/5 rounded-full blur-2xl -translate-x-1/2 -translate-y-1/2"></div>
+<div class="relative z-10 flex flex-col gap-6">
+<h2 class="font-headline-md text-[20px] md:text-headline-md text-white flex items-center gap-2">
+<span class="material-symbols-outlined text-primary">calendar_month</span>
+<span data-lang-key="form_title">对AI培训课程感兴趣？</span>
+</h2>
+<form class="flex flex-col gap-4" id="contactForm">
+<div>
+<input class="w-full input-underline font-body-md text-on-surface placeholder:text-on-surface-variant/50 focus:ring-0" data-lang-key-placeholder="form_name" id="name" placeholder="全名" required="" type="text"/>
+</div>
+<div>
+<input class="w-full input-underline font-body-md text-on-surface placeholder:text-on-surface-variant/50 focus:ring-0" data-lang-key-placeholder="form_email" id="email" placeholder="电子邮件" required="" type="email"/>
+</div>
+<div>
+<input class="w-full input-underline font-body-md text-on-surface placeholder:text-on-surface-variant/50 focus:ring-0" data-lang-key-placeholder="form_whatsapp" id="whatsapp" placeholder="WhatsApp 号码" required="" type="tel"/>
+</div>
+<div>
+<textarea class="w-full input-underline font-body-md text-on-surface placeholder:text-on-surface-variant/50 focus:ring-0 resize-none" data-lang-key-placeholder="form_message" id="message" placeholder="信息 / AI使用需求" required="" rows="3"></textarea>
+</div>
+<button class="mt-4 w-full bg-primary text-on-primary font-label-caps text-label-caps py-4 rounded-lg hover:bg-primary-fixed transition-colors active:scale-[0.98]" data-lang-key="form_button" type="submit">
+                            发送消息
+                        </button>
+</form>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-transparent full-width bottom-0 flex flex-col items-center gap-4 py-section-padding w-full max-w-container-max mx-auto border-t border-transparent z-50">
+<div class="flex gap-4 font-code-sm text-code-sm text-on-surface-variant">
+<a class="hover:text-secondary transition-colors opacity-80 hover:opacity-100" data-lang-key="footer_privacy" href="#">隐私权</a>
+<a class="hover:text-secondary transition-colors opacity-80 hover:opacity-100" data-lang-key="footer_terms" href="#">条款</a>
+</div>
+<div class="font-label-caps text-label-caps text-on-surface opacity-80 hover:opacity-100 transition-opacity text-center px-4">
+            © 2026 Chun Wah Gan. Powered by GitHub Pages.
+        </div>
+</footer>
+<script>
+        const translations = {
+            CN: {
+                title: "全民AI导师",
+                badge_title: "全民AI导师",
+                bio: "帮助您掌握 AI 技术，提高工作效率并优化业务运营。让我们一起构建智慧未来！",
+                link_tiktok_title: "TikTok - 全民AI导师",
+                link_tiktok_desc: "观看轻松的AI教程和科技提示",
+                link_ig_desc: "生活方式，每日分享和幕后花絮",
+                link_fb_title: "Facebook 主页",
+                link_fb_desc: "关注社区更新和AI讨论",
+                link_wa_title: "通过 WhatsApp 联系我",
+                link_wa_desc: "企业会议，个人辅导或商业合作",
+                link_email_title: "通过电子邮件联系我",
+                link_email_desc: "企业会议，个人辅导或商业合作",
+                form_title: "对AI培训课程感兴趣？",
+                form_name: "全名",
+                form_email: "电子邮件",
+                form_whatsapp: "WhatsApp 号码",
+                form_message: "信息 / AI使用需求",
+                form_button: "发送消息",
+                footer_privacy: "隐私权",
+                footer_terms: "条款",
+                alert_msg: "消息发送成功！我会尽快通过 WhatsApp / 电子邮件回复您。"
+            },
+            MY: {
+                title: "Tutor AI Semua",
+                badge_title: "Tutor AI Semua",
+                bio: "Membantu anda menguasai teknologi AI untuk meningkatkan produktiviti kerja dan mengoptimumkan operasi perniagaan. Jom bina masa depan pintar bersama!",
+                link_tiktok_title: "TikTok - Tutor AI",
+                link_tiktok_desc: "Tonton video tutorial AI & tips teknologi santai",
+                link_ig_desc: "Gaya hidup, perkongsian harian & behind the scenes",
+                link_fb_title: "Facebook Profile",
+                link_fb_desc: "Ikuti kemas kini komuniti dan perbincangan AI",
+                link_wa_title: "Hubungi Saya via WhatsApp",
+                link_wa_desc: "Sesi korporat, personal coaching atau kolaborasi perniagaan",
+                link_email_title: "Hubungi Saya via Emel",
+                link_email_desc: "Sesi korporat, personal coaching atau kolaborasi perniagaan",
+                form_title: "Berminat dengan Slot Latihan AI?",
+                form_name: "Nama Penuh",
+                form_email: "Emel",
+                form_whatsapp: "No. WhatsApp",
+                form_message: "Mesej / Keperluan Guna AI",
+                form_button: "HANTAR MESEJ",
+                footer_privacy: "Privasi",
+                footer_terms: "Terma",
+                alert_msg: "Mesej Berjaya Dihantar! Saya akan hubungi anda melalui WhatsApp / Emel secepat mungkin."
+            },
+            EN: {
+                title: "Universal AI Tutor",
+                badge_title: "Universal AI Tutor",
+                bio: "Helping you master AI technology to increase work productivity and optimize business operations. Let's build a smart future together!",
+                link_tiktok_title: "TikTok - AI Tutor",
+                link_tiktok_desc: "Watch relaxing AI tutorials & tech tips",
+                link_ig_desc: "Lifestyle, daily sharing & behind the scenes",
+                link_fb_title: "Facebook Profile",
+                link_fb_desc: "Follow community updates and AI discussions",
+                link_wa_title: "Contact me via WhatsApp",
+                link_wa_desc: "Corporate sessions, personal coaching or business collaborations",
+                link_email_title: "Contact me via Email",
+                link_email_desc: "Corporate sessions, personal coaching or business collaborations",
+                form_title: "Interested in AI Training Slots?",
+                form_name: "Full Name",
+                form_email: "Email",
+                form_whatsapp: "WhatsApp No.",
+                form_message: "Message / AI Requirements",
+                form_button: "SEND MESSAGE",
+                footer_privacy: "Privacy",
+                footer_terms: "Terms",
+                alert_msg: "Message Sent Successfully! I will contact you via WhatsApp / Email as soon as possible."
+            }
+        };
+
+        const langSwitcher = document.getElementById('lang-switcher');
+        
+        function updateLanguage(lang) {
+            const t = translations[lang];
+            
+            document.querySelectorAll('[data-lang-key]').forEach(el => {
+                const key = el.getAttribute('data-lang-key');
+                if (t[key]) el.textContent = t[key];
+            });
+
+            document.querySelectorAll('[data-lang-key-placeholder]').forEach(el => {
+                const key = el.getAttribute('data-lang-key-placeholder');
+                if (t[key]) el.placeholder = t[key];
+            });
+            
+            document.documentElement.lang = lang === 'CN' ? 'zh-CN' : (lang === 'MY' ? 'ms' : 'en');
+        }
+
+        langSwitcher.addEventListener('change', (e) => {
+            updateLanguage(e.target.value);
+        });
+
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const currentLang = document.getElementById('lang-switcher').value;
+            alert(translations[currentLang].alert_msg);
+            this.reset();
+        });
+        
+        // Initialize
+        updateLanguage('CN');
+    </script>
+</body></html>
